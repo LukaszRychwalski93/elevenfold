@@ -1,0 +1,80 @@
+{
+  "fee_to_valuation": [
+    {
+      "valuation_from_eur": 0,
+      "valuation_to_eur": 5000000,
+      "transfers": 8939,
+      "q25": 0.466,
+      "median": 0.857,
+      "q75": 1.5
+    },
+    {
+      "valuation_from_eur": 5000000,
+      "valuation_to_eur": 20000000,
+      "transfers": 2292,
+      "q25": 0.625,
+      "median": 0.955,
+      "q75": 1.333
+    },
+    {
+      "valuation_from_eur": 20000000,
+      "valuation_to_eur": 50000000,
+      "transfers": 570,
+      "q25": 0.75,
+      "median": 1.0,
+      "q75": 1.2
+    },
+    {
+      "valuation_from_eur": 50000000,
+      "valuation_to_eur": null,
+      "transfers": 119,
+      "q25": 0.794,
+      "median": 1.012,
+      "q75": 1.2
+    }
+  ],
+  "league_strength_champions_league": {
+    "matches": 888,
+    "matches_with_top5_club": 736,
+    "home_advantage_goals": 0.297,
+    "strength_goals_per_match": {
+      "GB1": 0.448,
+      "ES1": 0.031,
+      "IT1": -0.157,
+      "L1": -0.073,
+      "FR1": -0.249
+    },
+    "standard_error": {
+      "GB1": 0.216,
+      "ES1": 0.216,
+      "IT1": 0.22,
+      "L1": 0.214,
+      "FR1": 0.227
+    }
+  },
+  "league_offsets_from_movers": {
+    "season_pairs": 5864,
+    "league_changes": 492,
+    "persistence_b": 0.656,
+    "offset_points": {
+      "ES1": 1.46,
+      "FR1": -2.32,
+      "GB1": 3.78,
+      "IT1": -0.05,
+      "L1": -2.87
+    },
+    "standard_error": {
+      "ES1": 0.76,
+      "FR1": 0.66,
+      "GB1": 0.61,
+      "IT1": 0.71,
+      "L1": 0.82
+    }
+  },
+  "previous_season_weight": {
+    "players_with_three_seasons": 3450,
+    "b_current": 0.503,
+    "b_previous": 0.262,
+    "previous_season_weight": 0.521
+  }
+}

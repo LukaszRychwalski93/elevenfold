@@ -1,0 +1,1 @@
+"""Aplikacja backendu Elevenfold (FastAPI)."""

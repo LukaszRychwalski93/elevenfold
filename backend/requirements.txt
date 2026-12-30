@@ -1,0 +1,12 @@
+# Biblioteki backendu Elevenfold (Python 3.15). Instalacja:
+#   python3.15 -m venv .venv && .venv/bin/pip install -r requirements.txt
+pandas==3.1.2      # wczytanie oczyszczonych plików CSV przy imporcie do bazy
+fastapi==0.166.0   # serwer API
+uvicorn==0.56.0    # uruchamia serwer FastAPI
+pydantic==2.14.4   # schematy danych API (instalowany razem z FastAPI)
+pulp==4.3.1        # zapis modelu optymalizacyjnego (programowanie całkowitoliczbowe)
+highspy==1.16.1     # solver HiGHS używany przez PuLP (darmowy)
+pytest==9.2.0      # testy automatyczne
+httpx2==2.18.1     # klient HTTP używany w testach API
+scipy==1.18.1       # testy statystyczne (rozdział 5.2.3)
+matplotlib==3.11.2   # wykresy do rozdziału 5

@@ -1,0 +1,25 @@
+# --- Dane: duże pliki i baza nie trafiają do Gita (odtwarzane skryptami) ---
+data/processed/*.csv
+# baza elevenfold.sqlite JEST w repozytorium (decyzja autora 28.12.2026)
+data/database/*.sqlite-journal
+data/raw/*
+!data/**/README.md
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Frontend ---
+node_modules/
+dist/
+
+# --- System i edytor ---
+.DS_Store
+.vscode/
+.env
+
+data/experiments/*
+!data/experiments/README.md
+

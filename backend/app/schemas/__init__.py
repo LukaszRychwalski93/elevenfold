@@ -1,0 +1,1 @@
+"""Schematy danych API (Pydantic)."""
